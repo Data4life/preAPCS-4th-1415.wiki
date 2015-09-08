@@ -1,1 +1,1 @@
-Version Control is the act of keeping multiple programs well organized and running.
+Version Control is the act of keeping multiple programs well organized and running. It is good for multiple simultaneously running programs.
